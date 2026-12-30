@@ -1,0 +1,14 @@
+{
+  "name": "mercor-eval-harness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "APEX Benchmark, MCP tool-boundary schema & SSRF validator, and Cost x Performance Frontier console for Mercor.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/security.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
